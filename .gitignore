@@ -17,3 +17,4 @@ dbt/logs/
 dbt/dbt_packages/
 *.swp
 *.user.yml
+*.lock
