@@ -1,0 +1,18 @@
+{
+  "type": "record", "name": "HaStateChanged", "namespace": "lab.ha.v1",
+  "fields": [
+    {"name": "event_id", "type": "string"},
+    {"name": "entity_id", "type": "string"},
+    {"name": "domain", "type": "string"},
+    {"name": "state", "type": ["null", "string"], "default": null},
+    {"name": "prev_state", "type": ["null", "string"], "default": null},
+    {"name": "quality", "type": {"type": "enum", "name": "Quality",
+       "symbols": ["GOOD", "UNAVAILABLE", "UNKNOWN"]}},
+    {"name": "unit", "type": ["null", "string"], "default": null},
+    {"name": "device_class", "type": ["null", "string"], "default": null},
+    {"name": "last_changed", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "last_updated", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "ingested_at", "type": {"type": "long", "logicalType": "timestamp-millis"}},
+    {"name": "is_snapshot", "type": "boolean", "default": false}
+  ]
+}
