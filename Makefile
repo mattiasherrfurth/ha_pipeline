@@ -6,7 +6,7 @@ SHELL := /bin/bash
 # kubeconform installed: v0.8.0 
 OVERLAY := deploy/overlays/lab
 BUILDER ?= docker
-IMAGE_PREFIX ?= ghcr.io/yourname
+IMAGE_PREFIX ?= ghcr.io/mattiasherrfurth
 VERSION ?= 0.1.0
 CNPG_CHART_VERSION := 0.29.1
 
