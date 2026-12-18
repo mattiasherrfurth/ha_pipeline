@@ -11,13 +11,13 @@ VERSION ?= 0.1.0
 CNPG_CHART_VERSION := 0.29.1
 
 render:
-	> kubectl kustomize $(OVERLAY)
+> kubectl kustomize $(OVERLAY)
 
 validate:
-	> kubectl kustomize $(OVERLAY) | kubeconform -strict -ignore-missing-schemas -summary
+> kubectl kustomize $(OVERLAY) | kubeconform -strict -ignore-missing-schemas -summary
 
 deploy:
-	> kubectl apply -k $(OVERLAY)
+> kubectl apply -k $(OVERLAY)
 
 lock:
 > uv pip compile services/processor/pyproject.toml --generate-hashes --python-version 3.12 -o services/processor/requirements.lock
