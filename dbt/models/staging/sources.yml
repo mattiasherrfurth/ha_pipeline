@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: ha_state_changed
+        loaded_at_field: ingested_at
+        freshness:
+          warn_after: { count: 10, period: minute }
+          error_after: { count: 60, period: minute }
